@@ -8,9 +8,9 @@ Unitys tuleb:
 
 Arvutis:
 
-1. Laadida alla Android Studio
+1. Laadida alla Android Studio (et saada SDK pakettid)
 2. Käivitada see korra, sest see peaks veel lisa installeerimist tegema
-3. CMD käsureas leida navigeerida õigesse kausta ja kirjtuada koodijupp "adb.exe logcat -s Unity"
+3. CMD käsureas leida ja navigeerida kausta "user/AppData\Local\Android\Sdk\platform-tools" ja kirjtuada koodijupp "adb.exe logcat -s Unity"
 
 Android seadmes:
 
